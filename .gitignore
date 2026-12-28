@@ -1,0 +1,23 @@
+
+# Sensitive files, backups and credentials
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+*.gpg
+*.asc
+*.sql
+*.sql.gz
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.log
+zabbix.conf.php
+zabbix_server.conf
+id_rsa*
+id_ed25519*
+*.pp
+*.mod
